@@ -1,6 +1,6 @@
-/*body {
-	background-color: #FFD0E6;
-}*/
+body {
+	background-color: #F7F6CF;
+}
 
 h3, h4 {
 	/*color: #F08488;*/
@@ -24,17 +24,18 @@ nav {
 	position: sticky;
 	display: flex;
 	justify-content: space-evenly;
+	border: 5px solid #5784BA;	
+	background-color: #B6D8F2;
+	height: 50px;
 }
 
-#map {
+.map {
 	display: flex;
 	justify-content: center;
 }
 
-
-
-/*p {
-	color: #7D4FFE;
-}*/
+.lien {
+	padding: 15px;
+}
 
 
