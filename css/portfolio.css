@@ -1,0 +1,40 @@
+/*body {
+	background-color: #FFD0E6;
+}*/
+
+h3, h4 {
+	/*color: #F08488;*/
+	display: flex;
+	justify-content: center;
+}
+
+#sae {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+#image {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+}
+
+nav {
+	position: sticky;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+#map {
+	display: flex;
+	justify-content: center;
+}
+
+
+
+/*p {
+	color: #7D4FFE;
+}*/
+
+
