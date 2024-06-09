@@ -21,12 +21,12 @@ steps:
        dockerfile: docker/Dockerfile
        context: .
        registry: hub.codefirst.iut.uca.fr
-       registry_mirrors: mirror.grc.io
        repo: hub.codefirst.iut.uca.fr/nicolas.argaut/portfolio
        username:
          from_secret: SECRET_REGISTRY_USERNAME
        password:
          from_secret: SECRET_REGISTRY_PASSWORD
+      registry_mirrors: mirror.grc.io
 
   - name: deploy-container
     image: hub.codefirst.iut.uca.fr/thomas.bellembois/codefirst-dockerproxy-clientdrone:latest
