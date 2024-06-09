@@ -8,7 +8,7 @@ trigger:
 
 steps:
   - name: code-analysis
-    image: aosapps/drone-sonar-plugin
+    image: hub.codefirst.iut.uca.fr/clement.freville2/plugins/kaniko:latest
     settings: 
       sonar_host:
         from_secret: sonar_host
