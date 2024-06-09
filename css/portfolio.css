@@ -43,4 +43,9 @@ nav {
 	display: flex;
 }
 
+#scolaritee {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+}
 
