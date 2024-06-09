@@ -16,7 +16,7 @@ steps:
         from_secret: sonar_token
 
   - name: docker-build-and-push
-    image: hub.codefirst.iut.uca.fr/clement.freville2/plugins/kaniko:latest
+    image: plugins/docker
     settings:
        dockerfile: docker/Dockerfile
        context: .
